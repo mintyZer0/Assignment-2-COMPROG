@@ -1,0 +1,16 @@
+C:\Users\minty\source\repos\MilkTeaOrderingSystem\bin\Debug\net10.0-windows\MilkTeaOrderingSystem.exe
+C:\Users\minty\source\repos\MilkTeaOrderingSystem\bin\Debug\net10.0-windows\MilkTeaOrderingSystem.deps.json
+C:\Users\minty\source\repos\MilkTeaOrderingSystem\bin\Debug\net10.0-windows\MilkTeaOrderingSystem.runtimeconfig.json
+C:\Users\minty\source\repos\MilkTeaOrderingSystem\bin\Debug\net10.0-windows\MilkTeaOrderingSystem.dll
+C:\Users\minty\source\repos\MilkTeaOrderingSystem\bin\Debug\net10.0-windows\MilkTeaOrderingSystem.pdb
+C:\Users\minty\source\repos\MilkTeaOrderingSystem\obj\Debug\net10.0-windows\MilkTeaOrderingSystem.Form1.resources
+C:\Users\minty\source\repos\MilkTeaOrderingSystem\obj\Debug\net10.0-windows\MilkTeaOrderingSystem.vbproj.GenerateResource.cache
+C:\Users\minty\source\repos\MilkTeaOrderingSystem\obj\Debug\net10.0-windows\MilkTeaOrderingSystem.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\minty\source\repos\MilkTeaOrderingSystem\obj\Debug\net10.0-windows\MilkTeaOrderingSystem.AssemblyInfoInputs.cache
+C:\Users\minty\source\repos\MilkTeaOrderingSystem\obj\Debug\net10.0-windows\MilkTeaOrderingSystem.AssemblyInfo.vb
+C:\Users\minty\source\repos\MilkTeaOrderingSystem\obj\Debug\net10.0-windows\MilkTeaOrderingSystem.vbproj.CoreCompileInputs.cache
+C:\Users\minty\source\repos\MilkTeaOrderingSystem\obj\Debug\net10.0-windows\MilkTeaOrderingSystem.dll
+C:\Users\minty\source\repos\MilkTeaOrderingSystem\obj\Debug\net10.0-windows\refint\MilkTeaOrderingSystem.dll
+C:\Users\minty\source\repos\MilkTeaOrderingSystem\obj\Debug\net10.0-windows\MilkTeaOrderingSystem.pdb
+C:\Users\minty\source\repos\MilkTeaOrderingSystem\obj\Debug\net10.0-windows\MilkTeaOrderingSystem.genruntimeconfig.cache
+C:\Users\minty\source\repos\MilkTeaOrderingSystem\obj\Debug\net10.0-windows\ref\MilkTeaOrderingSystem.dll
