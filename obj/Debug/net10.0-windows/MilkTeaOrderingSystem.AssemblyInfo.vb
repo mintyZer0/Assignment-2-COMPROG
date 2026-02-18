@@ -16,7 +16,7 @@ Imports System.Reflection
 <Assembly: System.Reflection.AssemblyCompanyAttribute("MilkTeaOrderingSystem"),  _
  Assembly: System.Reflection.AssemblyConfigurationAttribute("Debug"),  _
  Assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0"),  _
- Assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0"),  _
+ Assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+16f406a295fa5b9694d1b476e7d4e01e5a16df9d"),  _
  Assembly: System.Reflection.AssemblyProductAttribute("MilkTeaOrderingSystem"),  _
  Assembly: System.Reflection.AssemblyTitleAttribute("MilkTeaOrderingSystem"),  _
  Assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0"),  _

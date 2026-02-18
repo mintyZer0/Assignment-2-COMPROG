@@ -1,0 +1,70 @@
+﻿Imports System.DirectoryServices.ActiveDirectory
+
+Public Class Form1
+
+    Private Sub btnCompute_Click(sender As Object, e As EventArgs) Handles btnCompute.Click
+        Dim sizeVal As Integer = getSelectedRadioButtonValue(grpSize)
+        Dim addonVal As Integer = getSelectedRadioButtonValue(grpAddon)
+        If txtName.Text = String.Empty Then
+            MessageBox.Show("Please enter customer name.")
+            Return
+        End If
+
+        Dim currentName As String = txtName.Text
+        Dim currentQty As Integer = getQty(txtQty)
+        Dim unitPrice As Integer = sizeVal + addonVal
+        lblResName.Text = currentName
+        lblResSize.Text = "₱" & sizeVal
+        lblResAddon.Text = "₱" & addonVal
+        lblResQty.Text = currentQty
+        lblResUnit.Text = "₱" & unitPrice
+        lblResTotal.Text = "₱" & (unitPrice * currentQty)
+
+    End Sub
+    Private Function getSelectedRadioButtonValue(grpBox As GroupBox)
+        Dim currentVal As Integer
+        For Each ctrl As Control In grpBox.Controls
+            If TypeOf ctrl Is RadioButton AndAlso DirectCast(ctrl, RadioButton).Checked Then
+                currentVal = DirectCast(ctrl, RadioButton).Tag
+                Return currentVal
+            End If
+        Next
+        Return 0
+
+    End Function
+
+    Private Function getQty(txtQty As TextBox) As Integer
+        Dim qty As Integer
+        If Integer.TryParse(txtQty.Text, qty) Then
+            Dim convertedVal As Integer = Integer.Parse(qty)
+            If convertedVal > 0 Then
+                Return convertedVal
+            Else
+                MessageBox.Show("Quantity must be greater than zero.")
+                Return 0
+            End If
+        Else
+            MessageBox.Show("Please enter a valid quantity.")
+            Return 0
+        End If
+    End Function
+
+    Private Sub btnAddQnt_Click(sender As Object, e As EventArgs) Handles btnAddQnt.Click
+        lblQty.Text = lblQty.Text + 1
+
+    End Sub
+
+    Private Sub btnSubtrQnt_Click(sender As Object, e As EventArgs) Handles btnSubtrQnt.Click
+        lblQty.Text = lblQty.Text - 1
+
+    End Sub
+
+    Private Sub btnExit_Click(sender As Object, e As EventArgs) Handles btnExit.Click
+        Dim selected As Integer = MsgBox("Are you sure?", MsgBoxStyle.Critical + MsgBoxStyle.YesNo, "Close Application")
+        If selected = 6 Then
+            Me.Close()
+        ElseIf selected = 7 Then
+            Return
+        End If
+    End Sub
+End Class

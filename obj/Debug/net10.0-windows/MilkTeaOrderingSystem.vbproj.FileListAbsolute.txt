@@ -14,3 +14,4 @@ C:\Users\minty\source\repos\MilkTeaOrderingSystem\obj\Debug\net10.0-windows\refi
 C:\Users\minty\source\repos\MilkTeaOrderingSystem\obj\Debug\net10.0-windows\MilkTeaOrderingSystem.pdb
 C:\Users\minty\source\repos\MilkTeaOrderingSystem\obj\Debug\net10.0-windows\MilkTeaOrderingSystem.genruntimeconfig.cache
 C:\Users\minty\source\repos\MilkTeaOrderingSystem\obj\Debug\net10.0-windows\ref\MilkTeaOrderingSystem.dll
+C:\Users\minty\source\repos\MilkTeaOrderingSystem\obj\Debug\net10.0-windows\MilkTeaOrderingSystem.sourcelink.json
